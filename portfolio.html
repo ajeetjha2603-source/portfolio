@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ajeet Jha | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+      color: #333;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      background: #ffffffcc;
+      backdrop-filter: blur(10px);
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #007bff;
+    }
+
+    section {
+      padding: 100px 8%;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text span {
+      color: #007bff;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      line-height: 1.6;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-right: 15px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+      transform: translateY(-2px);
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+    }
+
+    /* CARDS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* SKILLS */
+    .skills i {
+      font-size: 30px;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    /* CONTACT */
+    form {
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #007bff;
+      margin: 0 10px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        text-align: center;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Ajeet Jha</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Hello, I'm <span>Ajeet Jha</span></h2>
+    <h3>Computer Engineering Student | Aspiring Software Engineer</h3>
+    <p>
+      Passionate about software development, problem-solving, and building modern web applications.
+    </p>
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-title">
+    <h2>About Me</h2>
+  </div>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    I am a Softwate Engineering student with strong interest in programming, web development,
+    and software engineering. I enjoy learning new technologies and building real-world projects.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-title">
+    <h2>Skills</h2>
+  </div>
+  <div class="grid skills">
+    <div class="card"><i class="fas fa-code"></i><h4>C, C++, Java, Python</h4></div>
+    <div class="card"><i class="fas fa-laptop-code"></i><h4>HTML, CSS, JavaScript</h4></div>
+    <div class="card"><i class="fab fa-git-alt"></i><h4>Git & GitHub</h4></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-title">
+    <h2>Projects</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>College Event Notifier</h3>
+      <p>A web app to display upcoming college events.</p>
+      <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+      <a href="#" class="btn">GitHub</a>
+    </div>
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio to showcase skills and projects.</p>
+      <p><b>Tech:</b> HTML, CSS</p>
+      <a href="#" class="btn">Live Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-title">
+    <h2>Education</h2>
+  </div>
+  <div class="card" style="max-width:600px; margin:auto;">
+    <h3>B.Tech – Software Engineering</h3>
+    <p>MIT Academy of Engineering, Alandi</p>
+    <p>2025 – 2029</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact Me</h2>
+  </div>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Ajeet Jha</p>
+  <a href="#"><i class="fab fa-linkedin"></i></a>
+  <a href="#"><i class="fab fa-github"></i></a>
+</footer>
+
+</body>
+</html>
